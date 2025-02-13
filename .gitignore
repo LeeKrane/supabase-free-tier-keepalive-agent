@@ -1,0 +1,32 @@
+# Node.js modules
+/node_modules
+
+# Build output
+/dist
+
+# Environment variables
+.env
+
+# Logs
+*.log
+*log
+
+# IDE specific files
+.idea
+.vscode
+*.swp
+*.swo
+._*
+*.DS_Store
+
+# Temporary files
+/tmp
+/temp
+
+# Dependency manager specific
+pnpm-lock.yaml
+
+# Optional: Ignore OS-specific files
+Thumbs.db
+ehthumbs.db
+*.stackdump
