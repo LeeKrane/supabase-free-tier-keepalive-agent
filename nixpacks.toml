@@ -1,9 +1,9 @@
 [phases.setup]
-  nixPkgs = ["nodejs_20", "pnpm"]
+  nixPkgs = ["nodejs_20"]
 
 [phases.build]
   cachePaths = ["node_modules"]
-  cmds = ["pnpm install", "pnpm build"]
+  cmds = ["npm install", "npm run build"]
 
 [phases.start]
   cmd = "node dist/index.js"
