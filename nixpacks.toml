@@ -2,7 +2,15 @@
   nixPkgs = ["nodejs_20", "pnpm"]
 
 [phases.build]
+  cachePaths = ["node_modules"]
   cmds = ["pnpm install", "pnpm build"]
 
 [phases.start]
   cmd = "node dist/index.js"
+
+[start]
+  cmd = "node dist/index.js"
+
+[healthcheck]
+  path = "/health"
+  port = 3000
