@@ -124,7 +124,10 @@ function formatDuration(ms: number): string {
 
 async function fetchData(): Promise<boolean> {
   try {
-    const { data, error } = await supabase.from(targetTable).select("*");
+    const { data, error } = await supabase
+      .from(targetTable)
+      .select("*")
+      .limit(5);
 
     if (error) {
       console.error("Error fetching data:", error);
