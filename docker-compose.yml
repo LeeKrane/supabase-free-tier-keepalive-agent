@@ -1,0 +1,12 @@
+services:
+  supabase-fetcher:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "node", "healthcheck.js"]
+      interval: 5m
+      timeout: 10s
+      retries: 3
